@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(copy:*)",
+      "Bash(cp:*)",
+      "Bash(npm install)",
+      "Bash(rm:*)",
+      "Bash(npm run dev:*)",
+      "Bash(sqlite3:*)",
+      "Bash(curl:*)",
+      "Bash(ls:*)",
+      "Bash(mv:*)",
+      "Bash(ffmpeg:*)",
+      "Bash(python:*)",
+      "Bash(move backend\\database.sqlite backend_py\\database.sqlite)",
+      "Bash(move backend\\uploads backend_py\\uploads)",
+      "Bash(move:*)",
+      "Bash(pip install:*)",
+      "Bash(npm start)"
+    ],
+    "deny": []
+  }
+}

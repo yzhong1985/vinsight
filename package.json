@@ -1,0 +1,18 @@
+{
+  "name": "vinsight",
+  "version": "1.0.0",
+  "description": "Video insight generator - AI-powered video summarization",
+  "private": true,
+  "workspaces": [
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend_py && python start.py",
+    "dev:frontend": "cd frontend && npm run dev",
+    "install:all": "npm install && npm install --prefix frontend && pip install -r backend_py/requirements.txt"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
